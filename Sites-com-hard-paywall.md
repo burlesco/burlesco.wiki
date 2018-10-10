@@ -8,6 +8,7 @@ O Burlesco só funciona com [paywall poroso](https://burles.co/#o-que-%C3%A9-pay
 - Chronicle of Higher Education
 - Crusoé
 - Diário de Santa Maria
+- Flatout
 - Jornal O Popular
 - Le Monde Diplomatique Brasil
 - O Estado do Maranhão
